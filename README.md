@@ -1,2 +1,11 @@
-# FUTURE_UX_03
-An unofficial CRM dashboard concept for Meraqi Digital, designed to streamline client management, lead tracking, and follow-ups.
+A UI/UX design project for Future Interns Task 3, featuring a CRM dashboard for client management and lead tracking.
+Screens
+- Main Dashboard
+- Lead Pipeline
+- Client Management
+- Client Profile
+- Tasks & Follow-ups
+Tools Used
+- Canva
+Disclaimer
+This is an unofficial portfolio concept using fictional business data.
